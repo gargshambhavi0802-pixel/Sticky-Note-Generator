@@ -1,0 +1,30 @@
+body {
+    background-color: #424C44;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sticky_note_container {
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+    background-color: #839788;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+
+button {
+    height: 30px;
+    width: 100px;
+    border-radius: 12px;
+    font-size: large;
+    padding: 2px;
+    position: fixed;
+    bottom: 10px;
+    left: 50vw;
+    background-color: #EEE0CB;
+}
