@@ -15,9 +15,28 @@ body {
     border-radius: 5px;
     padding: 5px;
     margin: 10px;
+    position: relative;
 }
 
-button {
+.delete_btn{
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    z-index: 10;
+    background-color: transparent; /* Changed from #424C44 so it looks clean on all note colors */
+    border: none;                  /* Removes default button outline */
+    font-size: 18px;
+    cursor: pointer;
+    color: black;
+    visibility: hidden;
+    border: 1px solid black;
+}
+
+.sticky_note_container:hover .delete_btn{
+    visibility: visible;
+}
+
+#click_me {
     height: 30px;
     width: 100px;
     border-radius: 12px;
